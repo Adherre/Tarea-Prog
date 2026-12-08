@@ -1,7 +1,5 @@
 """Muestra el intérprete y si es un entorno virtual."""
 
-# Modificación para practicar Giff diff
-
 import sys
 
 print("Intérprete:", sys.executable)
