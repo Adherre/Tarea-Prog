@@ -13,6 +13,7 @@ Este repositorio contiene mis ejercicios de las unidades 1 y 2 del módulo de En
 | `UT01/` | Ejercicios de la unidad 1: [Elementos de un programa en Python] - Modificado desde la rama main   |
 | `UT02/` | Ejercicios de la unidad 2: [Estructuras de control y exexcepciones]                               |
 
+
 Dentro de cada carpeta, los ejercicios son archivos `.py` con el formato `UTxx_Axx` (por ejemplo, `UT01_A01.py` es la actividad 1 de la unidad 1).
 
 ## Requisitos
