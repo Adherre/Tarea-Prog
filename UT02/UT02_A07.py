@@ -1,6 +1,4 @@
 """Triangulo de asteriscos y tablas de multiplicar"""
-from UT01.A04.UT02_A05 import numero
-
 
 # PARTE A: Triangulo de asteriscos
 
