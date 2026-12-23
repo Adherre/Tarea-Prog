@@ -4,14 +4,11 @@
 **Ciclo:** [Desarrollo de aplicaciones WEB]
 **Módulo:** Entornos de desarrollo
 
-Este repositorio contiene mis ejercicios de las unidades 1 y 2 del módulo de Entornos de desarrollo, escritos en PyCharm. Está bajo control de versiones con Git como parte de la actividad UT03_AP1.1 de Entornos de Desarrollo.
+# Repositorio de Programación
 
-## Contenido
+Este repositorio contiene los ejercicios y actividades del módulo de Programación.
 
-| Carpeta | Contenido |                                                                                       |
-|---------|-----------|---------------------------------------------------------------------------------------|
-| `UT01/` | Ejercicios de la unidad 1: [Elementos de un programa en Python] - Modificado desde la rama main   |
-| `UT02/` | Ejercicios de la unidad 2: [Estructuras de control y exexcepciones]                               |
+En él se guardarán los trabajos realizados durante el curso utilizando Git y GitHub.                             |
 
 
 Dentro de cada carpeta, los ejercicios son archivos `.py` con el formato `UTxx_Axx` (por ejemplo, `UT01_A01.py` es la actividad 1 de la unidad 1).
