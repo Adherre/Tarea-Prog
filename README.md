@@ -1,60 +1,113 @@
-# Repositorio del módulo de Programación
+# 📚 Repositorio de Programación
 
-**Alumno/a:** [Adrián Herrero Pascual]
-**Ciclo:** [Desarrollo de aplicaciones WEB]
-**Módulo:** Entornos de desarrollo
+Repositorio académico del módulo de **Entornos de Desarrollo**, perteneciente al ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**.
 
-# Repositorio de Programación
+## 👨‍🎓 Datos del alumno
 
-Este repositorio contiene los ejercicios y actividades del módulo de Programación.
+| Campo | Información |
+|---|---|
+| **Alumno** | Adrián Herrero Pascual |
+| **Ciclo formativo** | Desarrollo de Aplicaciones Web |
+| **Módulo** | Entornos de Desarrollo |
 
-En él se guardarán los trabajos realizados durante el curso utilizando Git y GitHub.                             |
+## 📖 Descripción
 
+Este repositorio contiene los ejercicios y actividades realizados durante el curso.
 
-Dentro de cada carpeta, los ejercicios son archivos `.py` con el formato `UTxx_Axx` (por ejemplo, `UT01_A01.py` es la actividad 1 de la unidad 1).
+En él se almacenarán los trabajos desarrollados utilizando **Python**, así como las herramientas de control de versiones **Git y GitHub**.
 
-## Requisitos
+Los ejercicios están organizados en carpetas correspondientes a cada unidad de trabajo (UT).
 
-- Python 3.10 o superior
-- Git
+Cada ejercicio utiliza archivos `.py` siguiendo la siguiente nomenclatura:
 
-## Cómo ejecutar los ejercicios
+`UTxx_Axx.py`
 
-El entorno virtual (`.venv/`) no está incluido en el repositorio, porque depende del equipo y se puede volver a crear en cualquier momento.
+Por ejemplo:
+- `UT01_A01.py`: actividad 1 de la unidad 1.
+- `UT02_A01.py`: actividad 1 de la unidad 2.
 
-1. Clonar o descargar el repositorio y situarse en su carpeta raíz.
+## 🛠️ Requisitos
 
-2. Crear el entorno virtual:
+Para trabajar con este repositorio es necesario tener instalados:
 
-   ```bash
-   python -m venv .venv
-   ```
+- **Python 3.10** o superior.
+- **Git**.
 
-3. Activarlo:
+## 🚀 Instalación y ejecución
 
-   ```bash
-   # Windows (PowerShell)
-   .venv\Scripts\Activate.ps1
+### 1. Clonar el repositorio
 
-   # Windows (cmd)
-   .venv\Scripts\activate.bat
+Clona o descarga el repositorio y accede a su carpeta raíz.
 
-   # Linux / macOS
-   source .venv/bin/activate
-   ```
+### 2. Crear el entorno virtual
 
-4. Ejecutar un ejercicio indicando su ruta:
+El entorno virtual (`.venv/`) no está incluido en el repositorio, ya que depende de cada equipo y puede generarse de nuevo cuando sea necesario.
 
-   ```bash
-   python UT01/UT01_A01.py
-   python UT02/UT02_A01.py
-   ```
+```bash
+python -m venv .venv
+```
 
-## Qué no se versiona
+### 3. Activar el entorno virtual
 
-El archivo `.gitignore` excluye lo que no debe formar parte del repositorio:
+Según el sistema operativo, utiliza el comando correspondiente:
 
-- `.venv/`: entorno virtual.
-- `__pycache__/` y `*.pyc`: archivos generados por el intérprete.
-- `.idea/`: configuración personal de PyCharm.
-- `.env` y `*.env`: archivos con contraseñas o claves.
+**Windows (PowerShell):**
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**Windows (CMD):**
+```cmd
+.venv\Scripts\activate.bat
+```
+
+**Linux / macOS:**
+```bash
+source .venv/bin/activate
+```
+
+### 4. Ejecutar los ejercicios
+
+Para ejecutar un ejercicio, utiliza Python indicando la ruta del archivo:
+
+```bash
+python UT01/UT01_A01.py
+python UT02/UT02_A01.py
+```
+
+## 📁 Estructura del repositorio
+
+La organización de los archivos sigue una estructura por unidades de trabajo:
+
+```text
+Repositorio/
+│
+├── UT01/
+│   └── UT01_A01.py
+│
+├── UT02/
+│   └── UT02_A01.py
+│
+├── .gitignore
+└── README.md
+```
+
+*Nota: la estructura mostrada es un ejemplo orientativo.*
+
+## 🚫 Archivos excluidos del repositorio
+
+El archivo `.gitignore` contiene las reglas necesarias para evitar subir archivos innecesarios, temporales o que puedan contener información sensible.
+
+Entre ellos se encuentran:
+
+| Archivo o carpeta | Descripción |
+|---|---|
+| `.venv/` | Entorno virtual de Python. |
+| `__pycache__/` | Archivos de caché generados por Python. |
+| `*.pyc` | Archivos compilados de Python. |
+| `.idea/` | Configuración personal de PyCharm. |
+| `.env` y `*.env` | Archivos que pueden contener contraseñas o claves privadas. |
+
+---
+
+**Repositorio académico – Desarrollo de Aplicaciones Web (DAW)**
